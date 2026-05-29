@@ -1,6 +1,6 @@
-# Mounika's AI Portfolio — Premium Developer Showcase
+# Shaik Shahabaz's AI Portfolio — Premium Developer Showcase
 
-This is a premium, AI-powered portfolio website for Mounika Murugonda, a Senior Frontend Developer. It features a RAG-based AI chatbot, interactive career timelines, and a modern glassmorphism design system.
+This is a premium, AI-powered portfolio website for Shaik Shahabaz, a Junior Software Engineer. It features a RAG-based AI chatbot, interactive career timelines, and a modern glassmorphism design system.
 
 ## 🚀 Tech Stack
 
@@ -62,7 +62,7 @@ VITE_API_URL=http://localhost:3000/api
 3. Run the migrations found in `./supabase/migrations` to create the `documents` and `contacts` tables.
 
 ### 5. Ingest Data (Train the AI)
-Populate the vector store with Mounika's professional context.
+Populate the vector store with Shaik Shahabaz's professional context.
 ```bash
 cd apps/api
 npm run ingest
@@ -119,7 +119,7 @@ The chatbot uses **Retrieval-Augmented Generation (RAG)**.
 
 ## ✉️ Contact System
 - Submissions are saved to the Supabase `contacts` table.
-- A background trigger sends a formatted email notification to Mounika using **Resend**.
+- A background trigger sends a formatted email notification to Shaik Shahabaz using **Resend**.
 
 ## 🛡️ Security
 This repo is configured with a strict `.gitignore` to prevent leaking:
@@ -128,4 +128,4 @@ This repo is configured with a strict `.gitignore` to prevent leaking:
 - Raw resume files or private documents.
 
 ---
-Built with ❤️ by Mounika Murugonda
+Built with ❤️ by Shaik Shahabaz
